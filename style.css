@@ -1,0 +1,71 @@
+
+body {
+    background-color: #165B33;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    color: #FFD700;
+    font-size: 30px;
+}
+
+p {
+    font-size: 18px;
+}
+
+#calendario {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 10px;
+}
+
+
+.casella {
+    background: linear-gradient(145deg, #D32F2F, #8B0000);
+    color: #FFD700;
+    padding: 25px 10px;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 15px;
+    cursor: pointer;
+    border: 2px solid #FFD700;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.casella:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 15px rgba(255,215,0,0.5);
+}
+
+
+/* Adattamento agli smartphone */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    #calendario {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        padding: 8px;
+    }
+
+    .casella {
+        padding: 20px 5px;
+        font-size: 20px;
+        border-radius: 12px;
+    }
+
+}

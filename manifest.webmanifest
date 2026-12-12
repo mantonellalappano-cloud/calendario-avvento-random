@@ -1,0 +1,23 @@
+
+{
+    "name": "Calendario dell'Avvento",
+    "short_name": "Calendario",
+    "description": "Il mio calendario dell'Avvento natalizio",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#165B33",
+    "theme_color": "#165B33",
+    "icons": [
+        {
+            "src": "icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
